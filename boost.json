@@ -1,0 +1,8 @@
+{
+    "agents": [
+        "opencode",
+        "gemini"
+    ],
+    "cloud": true,
+    "guidelines": true
+}
